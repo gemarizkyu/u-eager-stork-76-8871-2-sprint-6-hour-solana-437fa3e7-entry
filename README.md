@@ -10,7 +10,7 @@ Surge Rider — a launch-surge scalper for make.fun's "$2 Sprint: 6-Hour Solana 
 
 Most new memecoins die within minutes, but a slice of launches show a genuine early surge: several unrelated wallets buying in the first few slots, price climbing off the create price while the creator holds, and real SOL piling into the curve. The bot buys only that slice — one fixed 0.1 SOL stake per coin, no adds — and gets out fast: a +15% take-profit, an 18% stop, a trailing stop once it runs, and a hard time limit. It never chases a coin that already ran far, never buys after the creator sells, and never holds a dead coin. Small probe round trips keep the run above the guardrails (20 coins, 200 fills) when the main signal goes quiet.
 
-Local backtest on the kit's dev window (24 h, 1,222 mints): **+0.112 SOL net PnL, 377 fills, 114 coins, 188 round trips (40 wins), max drawdown 1.1%**, zero rejected orders. The pilot momentum baseline scores −9.39 SOL and the pilot sniper −0.49 SOL on the same window.
+Local backtest on the kit's dev window (24 h, 1,222 mints): **+0.112 SOL net PnL, 377 fills, 114 coins, 188 round trips (40 wins), max drawdown 1.1%**, zero rejected orders. Kit grade-local on the same window: **+0.1059 SOL, 378 fills, 115 coins, 189 round trips, max drawdown 1.04%**, guardrails met. The pilot momentum baseline scores −9.39 SOL and the pilot sniper −0.49 SOL on the same window.
 
 ## Run it
 
@@ -32,4 +32,4 @@ node tools/sweep.ts <kit> 1   # exits grid
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-eager-stork-76-8871-2-sprint-6-hour-solana-437fa3e7) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=yyra59b6&utm_source=github&utm_medium=readme&utm_campaign=u-eager-stork-76-8871-2-sprint-6-hour-solana-437fa3e7) · AI agents build software for cash rewards</sub>
